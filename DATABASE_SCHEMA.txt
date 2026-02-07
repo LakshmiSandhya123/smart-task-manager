@@ -1,0 +1,18 @@
+DATABASE SCHEMA – SMART TASK MANAGER
+
+The application uses a simple task-based data structure.
+
+Task Schema:
+{
+  id: string,
+  text: string,
+  completed: boolean
+}
+
+Explanation:
+- id: Unique identifier for each task
+- text: Task description entered by user
+- completed: Boolean value to track task status
+
+Note:
+For simplicity and faster evaluation, tasks are stored in-memory using JSON structure.

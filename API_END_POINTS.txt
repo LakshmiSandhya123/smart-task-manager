@@ -1,0 +1,25 @@
+API ENDPOINTS – SMART TASK MANAGER
+
+1. GET /tasks
+Purpose:
+Fetches all tasks from the backend.
+
+Response:
+Returns an array of task objects with id, text, and completed status.
+
+
+2. POST /tasks
+Purpose:
+Used to add a new task or update an existing task.
+
+Request Body:
+{
+  id: string,
+  text: string,
+  completed: boolean
+}
+
+
+3. DELETE /tasks/:id
+Purpose:
+Deletes a task using its unique ID.
